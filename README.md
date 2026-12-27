@@ -1,5 +1,4 @@
-# Altar-Store-Data-Analysis
-# Excel Data Analysis Using Pivot Tables
+# Altar-Store-Data-Analysis Using Pivot Tables
 
 ## Project Overview
 This project focuses on analyzing sales data using Microsoft Excel Pivot Tables to identify trends, customer purchasing behavior, sales performance, and business insights.
@@ -36,3 +35,13 @@ To analyze sales data using Excel Pivot Tables and answer important business que
 
 ## Conclusion
 This project helped me gain practical experience in Excel-based data analysis, Pivot Tables, data visualization, and business reporting.
+
+## Conclusion & Business Recommendations
+
+This project helped me understand how to analyze sales data using Microsoft Excel Pivot Tables and visualizations.
+
+The final sales report explains:
+- **What happened?** Understand overall sales performance, orders, customer behavior, and top-performing categories.
+- **Why did it happen?** Identify trends, patterns, and factors affecting sales performance.
+- **What should happen next?** Suggest business improvements, focus on high-performing products and states, improve low-performing areas, and plan future sales strategies.
+The objective of this project is not only to analyze historical data but also to help businesses make better decisions and plan their next steps using data-driven insights.
